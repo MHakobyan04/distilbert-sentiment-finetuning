@@ -1,0 +1,16 @@
+# Ignore the large model weights and training checkpoints
+models/
+
+# Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# PyCharm and OS specific files
+.idea/
+.DS_Store
+
+# Logs and results
+models/logs/
+models/results/
